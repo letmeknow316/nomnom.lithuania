@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOMNOM - Street Food</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              nomnom: {
+                purple: '#7E5BFF',
+                orange: '#FF7849',
+                beige: '#FFF5E6',
+                moss: '#C8D5B9',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+</head>
+<body class="bg-nomnom-beige dark:bg-gray-900 transition-colors duration-300">
+    <custom-navbar></custom-navbar>
+    
+    <!-- Hero Section -->
+    <section class="relative h-screen overflow-hidden">
+      <div class="absolute inset-0 bg-black/30 z-10"></div>
+      <video autoplay muted loop class="absolute inset-0 w-full h-full object-cover">
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-sizzling-burger-on-a-hot-grill-22688-large.mp4" type="video/mp4">
+      </video>
+      
+      <div class="relative z-20 h-full flex flex-col justify-center items-center text-center px-4">
+        <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 animate-fadeIn">
+          <span class="text-nomnom-orange">NOM</span><span class="text-nomnom-purple">NOM</span>
+        </h1>
+        <p class="text-xl md:text-2xl text-nomnom-moss mb-8 max-w-2xl animate-fadeIn delay-100">
+          Vienintelis jūrų greitas maistas Lietuvoje. Skonis, kuris nukreipia dėmesį net nuo mėsos.
+        </p>
+        <a href="#menu" class="bg-nomnom-purple hover:bg-nomnom-orange text-white font-bold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 animate-fadeIn delay-200">
+          Pasinerk į meniu
+        </a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 px-4 bg-nomnom-moss dark:bg-gray-800">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+          <div class="md:w-1/2 animate-slideInLeft">
+            <h2 class="text-4xl font-bold text-nomnom-purple dark:text-white mb-6">Naujiena: Black Sea Royale</h2>
+            <p class="text-lg text-gray-700 dark:text-gray-300 mb-6">
+              Juodasis belgiškas vaflis, turintis traškią tekstūrą ir lengvą tešlos saldumą.
+Patiekiame jį su švelniomis krevetėmis, minkštais kalmarų žiedais, šviežia rukola ir raudonaisiais ikrais, suteikiančiais sūriai jūrišką akcentą.
+Apačioje — kreminė avokado pasta ir gaivus laimų padažas, suteikiantis patiekalui citrusinio ryškumo ir skonio balanso.
+Tai traškus, šviežias, neįprastas ir tikrai jūriškas skonių derinys.
+            </p>
+            <div class="flex items-center gap-4">
+            </div>
+          </div>
+          <div class="md:w-1/2 animate-slideInRight">
+            <img src="img/blacksearoyale.png" alt="NOMNOM food truck" class="rounded-xl shadow-2xl w-full">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 px-4 bg-nomnom-beige dark:bg-gray-900">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold text-nomnom-orange mb-4">Meniu, gimęs iš jūros</h2>
+          <p class="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+            Sukurta jūros. Patiekiama su charakteriu.
+          </p>
+        </div>
+
+        <!-- Menu Categories -->
+
+        <!-- Food Slider -->
+        <div class="swiper foodSwiper mb-16">
+          <div class="swiper-wrapper pb-12">
+            <!-- Slide 1 -->
+            <div class="swiper-slide">
+              <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105">
+                <img src="img/yumpocket.png" alt="Signature Burger" class="w-full h-64 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-xl font-bold text-nomnom-purple dark:text-white">Yum Pocket</h3>
+                    <span class="bg-nomnom-orange text-white text-sm font-bold px-3 py-1 rounded-full">€6.00</span>
+                  </div>
+                  <p class="text-gray-600 dark:text-gray-300 mb-4">Minkšta bandelė su klasikinio Tailando sriubos Tom Yum įdaru: rūgštus laimas, šviežia citrinžolė, imbieras, čili, kokoso pienas ir pasirinktinai vištiena arba krevetės. Derinys rūgštaus, aštraus ir aromatingo skonio. Sultinys patiekiamas atskirai, kad patys galėtumėte sukurti tobulą skonį.</p>
+                  <button class="w-full bg-nomnom-purple hover:bg-nomnom-orange text-white py-2 rounded-full transition-colors">
+                    Į krepšelį
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 4 -->
+            <div class="swiper-slide">
+              <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105">
+                <img src="img/blacksearoyale.png" alt="Buddha Bowl" class="w-full h-64 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-xl font-bold text-nomnom-purple dark:text-white">Black Sea Royale</h3>
+                    <span class="bg-nomnom-orange text-white text-sm font-bold px-3 py-1 rounded-full">€9.00</span>
+                  </div>
+                  <p class="text-gray-600 dark:text-gray-300 mb-4">uodoji belgiška vaflė su krevetėmis, kalmarais, rukola ir raudonosiomis ikromis, su avokadų ir laimų padažu. Trašku, šviežia ir neįprasta!</p>
+                  <button class="w-full bg-nomnom-purple hover:bg-nomnom-orange text-white py-2 rounded-full transition-colors">
+                    Į krepšelį
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 2 -->
+            <div class="swiper-slide">
+              <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105">
+                <img src="img/octopuskebab.png" alt="Spicy Wrap" class="w-full h-64 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-xl font-bold text-nomnom-purple dark:text-white">Octopus Kebab</h3>
+                    <span class="bg-nomnom-orange text-white text-sm font-bold px-3 py-1 rounded-full">€11.00</span>
+                  </div>
+                  <p class="text-gray-600 dark:text-gray-300 mb-4">Sultingas aštunkojo kebabas, marinuotas citruso ir prieskoninių žolelių mišinyje, keptas ant grotelių iki auksinės plutelės. Patiekiamas su pasirinktu padažu ir šviežiomis daržovėmis — tobula jūros skonių ir lengvos aštrumo harmonija!</p>
+                  <button class="w-full bg-nomnom-purple hover:bg-nomnom-orange text-white py-2 rounded-full transition-colors">
+                    Į krepšelį
+                  </button>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 3 -->
+            <div class="swiper-slide">
+              <div class="bg-white dark:bg-gray-800 rounded-xl overflow-hidden shadow-lg transition-transform duration-300 hover:scale-105">
+                <img src="img/crabroll.png" alt="Loaded Fries" class="w-full h-64 object-cover">
+                <div class="p-6">
+                  <div class="flex justify-between items-start mb-2">
+                    <h3 class="text-xl font-bold text-nomnom-purple dark:text-white">Crab Roll</h3>
+                    <span class="bg-nomnom-orange text-white text-sm font-bold px-3 py-1 rounded-full">€12.00</span>
+                  </div>
+                  <p class="text-gray-600 dark:text-gray-300 mb-4">Minkštas blynelis su Philadelphia sūriu, sultingu krabo mėsa ir šviežiu avokadu. Viršuje šiek tiek raudonųjų ikrų, traškių sezamo užuominų ir švelniai aštrus spąsyj majonezas sukuria tobulą skonį!</p>
+                  <button class="w-full bg-nomnom-purple hover:bg-nomnom-orange text-white py-2 rounded-full transition-colors">
+                    Į krepšelį
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+        <!-- Special Offer -->
+        <div class="bg-nomnom-purple rounded-2xl p-8 md:p-12 text-white relative overflow-hidden">
+          <div class="absolute -right-20 -top-20 w-64 h-64 bg-nomnom-orange rounded-full opacity-20"></div>
+          <div class="relative z-10 flex flex-col md:flex-row items-center justify-between">
+            <div class="mb-6 md:mb-0">
+              <h3 class="text-2xl md:text-3xl font-bold mb-2">Hungry Hour</h3>
+              <p class="text-nomnom-moss">Kiekvieną darbo dieną 15:00–17:00</p>
+            </div>
+            <div class="text-center md:text-right">
+              <p class="text-4xl md:text-5xl font-bold mb-2">10% NUOLAIDA</p>
+              <p class="text-nomnom-moss">Visiems meniu patiekalams, išskyrus gėrimus.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="py-20 px-4 bg-nomnom-beige dark:bg-gray-900">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold text-nomnom-orange mb-4">Visos mūsų vietos</h2>
+          <p class="text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
+            Ieškoti nereikia — jūs žinote, kur mus rasti.
+          </p>
+        </div>
+
+        <div class="flex flex-col md:flex-row gap-12">
+          <div class="md:w-1/2 bg-white dark:bg-gray-800 p-8 rounded-xl shadow-lg">
+            <h3 class="text-2xl font-bold text-nomnom-purple dark:text-white mb-6">Mūsų lokacija</h3>
+            
+            <div class="flex items-start mb-6">
+              <div class="bg-nomnom-purple/10 dark:bg-gray-700 p-3 rounded-lg mr-4">
+                <i data-feather="map-pin" class="text-nomnom-purple w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-800 dark:text-white">Vilnius Old Town Square</h4>
+                <p class="text-gray-600 dark:text-gray-400">11:00  - 22:00 PM</p>
+              </div>
+            </div>
+
+            <div class="flex items-start mb-6">
+              <div class="bg-nomnom-orange/10 p-3 rounded-lg mr-4">
+                <i data-feather="clock" class="text-nomnom-orange w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-800 dark:text-white">Darbo laikas</h4>
+                <p class="text-gray-600 dark:text-gray-400">
+                  Mon-Fri: 11:00 - 21:00<br>
+                  Sat-Sun: 12:00 - 22:00
+                </p>
+              </div>
+            </div>
+
+            <div class="flex items-start">
+              <div class="bg-nomnom-moss/20 p-3 rounded-lg mr-4">
+                <i data-feather="phone" class="text-nomnom-moss w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-800 dark:text-white">Mūsų telefonas (išankstiniams užsakymams ir papildomai informacijai)</h4>
+                <p class="text-gray-600 dark:text-gray-400">+380 66 357 64 62</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:w-1/2 bg-gray-200 dark:bg-gray-700 rounded-xl overflow-hidden">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2304.219426156724!2d25.27940821589056!3d54.687377980290566!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46dd9401dc4b5f7d%3A0x5b7e84dfa0f8f8f3!2sVilnius%20Old%20Town!5e0!3m2!1sen!2slt!4v1684835600000!5m2!1sen!2slt" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              class="min-h-[400px] md:min-h-[300px]"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-20 px-4 bg-nomnom-purple text-white">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-4xl font-bold mb-6">Prenumeruok naujienlaiškį</h2>
+        <p class="text-xl text-nomnom-moss mb-8 max-w-2xl mx-auto">
+          Sužinok pirmas apie naujus patiekalus ir mūsų food truck’ų atsiradimą naujose lokacijose.
+        </p>
+        
+        <form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+          <input 
+            type="email" 
+            placeholder="Jūsų el. paštas" 
+            class="flex-grow px-4 py-3 rounded-full text-gray-800 focus:outline-none focus:ring-2 focus:ring-nomnom-orange"
+            required
+          >
+          <button 
+            type="submit" 
+            class="bg-nomnom-orange hover:bg-white hover:text-nomnom-orange text-white font-bold py-3 px-8 rounded-full transition-all duration-300"
+          >
+            Registruotis
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+      feather.replace();
+      
+      // Initialize Swipers
+      const foodSwiper = new Swiper(".foodSwiper", {
+        slidesPerView: 1,
+        spaceBetween: 20,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        breakpoints: {
+          640: {
+            slidesPerView: 2,
+          },
+          1024: {
+            slidesPerView: 3,
+          },
+        },
+      });
+
+      const reviewSwiper = new Swiper(".reviewSwiper", {
+        slidesPerView: 1,
+        spaceBetween: 30,
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        breakpoints: {
+          768: {
+            slidesPerView: 2,
+          },
+        },
+      });
+    </script>
+</body>
+</html>
